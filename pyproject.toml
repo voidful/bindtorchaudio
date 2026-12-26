@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bindtorchaudio"
+version = "0.3"
+description = "Check TorchAudio compatibility with the current PyTorch installation"
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.scripts]
+bindtorchaudio = "bindtorchaudio:main"
+
+[tool.setuptools]
+py-modules = ["bindtorchaudio"]
