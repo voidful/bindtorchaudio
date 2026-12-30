@@ -4,6 +4,8 @@ Find a TorchAudio version for the PyTorch in **this interpreter**. Checking
 uses installed package metadata. It does not import torch, contact an index
 or change packages.
 
+[Version selection](bindtorchaudio.py) · [Package metadata](pyproject.toml) · [Tests](test_bindtorchaudio.py)
+
 ## Preview first
 
 Run from this checkout with Python 3.8+. The first example also works on a
